@@ -45,6 +45,17 @@ a.tool:active { transform: scale(.99); }
 .tool .tag { flex: none; font-size: .75rem; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 2px 10px; }
 .msg { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 24px 16px; text-align: center; color: var(--muted); }
 .msg h2 { margin: 0 0 6px; color: var(--ink); font-size: 1.05rem; }
+button.tool { font: inherit; }
+.back { justify-self: start; border: 0; background: none; color: var(--brand); padding: 4px 2px; font-size: .95rem; }
+.sim { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 16px; display: grid; gap: 10px; }
+.sim h2 { margin: 0; font-size: 1.05rem; }
+.sim p { margin: 0; color: var(--muted); font-size: .86rem; }
+.rm { position: relative; border-radius: 12px; overflow: hidden; }
+.rm img { display: block; width: 100%; height: auto; }
+.rm-hit { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(3, 1fr); }
+.rm-hit a { display: block; }
+.rm-hit a:active { background: rgba(255,255,255,.18); }
+.sim-note { margin: 0; padding-left: 1.2em; color: var(--muted); font-size: .86rem; }
 .wrap, .panel, .card, .order, .o, .sum, .kv, .two, .row, .line, .fr, .tiles, .list { min-width: 0; }
 .wrap > *, .panel > *, .two > *, .row > *, .sum > *, .kv > * { min-width: 0; }
 input, select, textarea { max-width: 100%; min-width: 0; box-sizing: border-box; }
@@ -67,6 +78,6 @@ h2, h3, b, small, dd, .note, .bank, .o div, .order div { overflow-wrap: anywhere
 <div class="list" id="list" hidden></div>
 </div>
 <script src="https://static.line-scdn.net/liff/edge/versions/2.31.2/sdk.js"></script>
-<script src="app.js?v=20261112-hf"></script>
+<script src="app.js?v=20261128-menu"></script>
 </body>
 </html>
