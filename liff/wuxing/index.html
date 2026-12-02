@@ -126,6 +126,13 @@ a.crystal:active { opacity: .7; }
 .persona p { margin: 0; }
 .persona .pair b { font-family: var(--display); font-size: 1.2rem; }
 .persona .pair small { color: var(--muted); font-size: .78rem; margin-left: 4px; }
+.overview { background: var(--bg); border: 1px solid var(--line); border-radius: 16px; padding: 12px 14px; display: grid; gap: 10px; }
+.ov-item { display: grid; gap: 4px; }
+.ov-item p { margin: 0; font-size: .92rem; line-height: 1.55; }
+.ov-tag { justify-self: start; font-size: .76rem; font-weight: 700; border-radius: 999px; padding: 2px 10px; }
+.ov-tag.good { background: var(--brand-soft); color: var(--brand); }
+.ov-tag.warn { background: color-mix(in srgb, var(--earth) 16%, transparent); color: var(--earth); }
+.ov-bridge { margin: 0; font-size: .82rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 8px; }
 .faq { display: grid; gap: 8px; }
 .qa { border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; }
 .qa summary { font-weight: 700; color: var(--ink); font-size: .92rem; }
@@ -247,6 +254,7 @@ input, select, textarea { font-size: 16px !important; }
 <p class="summary" id="summary"></p>
 <p class="note" id="hourNote" hidden></p>
 <p class="note" id="dstNote" hidden></p>
+<div class="overview" id="overview"></div>
 <svg class="radar" id="radar" viewBox="-140 -132 280 268" role="img" aria-label="五行加權分布雷達圖"></svg>
 <div class="bars" id="bars" role="img" aria-label="五行比例長條圖"></div>
 <h2 id="dmTitle">你的本命特質</h2>
@@ -278,6 +286,6 @@ input, select, textarea { font-size: 16px !important; }
 <script src="https://static.line-scdn.net/liff/edge/versions/2.31.2/sdk.js"></script>
 <script src="lib/lunar.min.js"></script>
 <script src="lib/wuxing.js?v=20261118-c"></script>
-<script src="app.js?v=20261121-layout"></script>
+<script src="app.js?v=20261202-overview"></script>
 </body>
 </html>
